@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1599012090517540869",
+    "conversation_id": "2124881914200990108",
+    "created_at": "2026-11-23T15:11:24.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:11:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124883519239549273"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1820843841190256640",
+          "start": 0,
+          "username": "kirakira5th"
+        },
+        {
+          "end": 21,
+          "id": "2105470749217800192",
+          "start": 13,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124883519239549273",
+    "in_reply_to_user_id": "1820843841190256640",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124881914200990108",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kirakira5th @gscdrd3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1550,
+        "media_key": "3_2124881902507331585",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0Y1QybEAExGSw.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599012090517540869",
+        "conversation_id": "2124881914200990108",
+        "created_at": "2026-11-23T15:11:24.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:11:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124883519239549273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1820843841190256640",
+              "start": 0,
+              "username": "kirakira5th"
+            },
+            {
+              "end": 21,
+              "id": "2105470749217800192",
+              "start": 13,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124883519239549273",
+        "in_reply_to_user_id": "1820843841190256640",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124881914200990108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kirakira5th @gscdrd3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124881902507331585"
+          ]
+        },
+        "author_id": "1820843841190256640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124881914200990108",
+        "created_at": "2026-11-23T15:05:01.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:05:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124881914200990108"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yl2F2CqKVQ",
+              "end": 30,
+              "expanded_url": "https://x.com/kirakira5th/status/2124881914200990108/photo/1",
+              "media_key": "3_2124881902507331585",
+              "start": 7,
+              "url": "https://t.co/yl2F2CqKVQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124881914200990108",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124881902507331585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是你们谁😁 https://t.co/yl2F2CqKVQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2124883519239549273",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3024,
+          "following_count": 1423,
+          "like_count": 37148,
+          "listed_count": 8,
+          "media_count": 1309,
+          "tweet_count": 12000
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-06T15:26:26.000Z",
+        "description": "日记本",
+        "id": "1820843841190256640",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2124881914200990108",
+        "name": "坂下夏夏（备孕版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820843841190256640/1764147835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019505350790017024/uMN1KxA2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 779,
+          "following_count": 864,
+          "like_count": 6286,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 2299
+        },
+        "url": "",
+        "username": "kirakira5th",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124851991956602893",
+        "name": "网调且骚爹（备孕中）",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 1130,
+          "like_count": 1214,
+          "listed_count": 4,
+          "media_count": 189,
+          "tweet_count": 1666
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

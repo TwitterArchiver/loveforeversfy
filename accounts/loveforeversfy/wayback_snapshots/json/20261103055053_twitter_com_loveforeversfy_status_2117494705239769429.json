@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117060247835627520"
+      ],
+      "media_source_tweet_id": [
+        "2117157261101469788"
+      ]
+    },
+    "author_id": "1599012090517540869",
+    "conversation_id": "2117494705239769429",
+    "created_at": "2026-11-03T05:50:53.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:50:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117494705239769429"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "4484785573",
+          "start": 3,
+          "username": "Darkvibe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SzYvVhqxPE",
+          "end": 37,
+          "expanded_url": "https://x.com/Darkvibe/status/2117157261101469788/photo/1",
+          "media_key": "3_2117060247835627520",
+          "start": 14,
+          "url": "https://t.co/SzYvVhqxPE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117494705239769429",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2117060247835627520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3252
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117157261101469788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Darkvibe: https://t.co/SzYvVhqxPE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1360,
+        "media_key": "3_2117060247835627520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFPFChX0AAZ6W6.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117060247835627520"
+          ],
+          "media_source_tweet_id": [
+            "2117157261101469788"
+          ]
+        },
+        "author_id": "1599012090517540869",
+        "conversation_id": "2117494705239769429",
+        "created_at": "2026-11-03T05:50:53.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:50:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117494705239769429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "4484785573",
+              "start": 3,
+              "username": "Darkvibe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SzYvVhqxPE",
+              "end": 37,
+              "expanded_url": "https://x.com/Darkvibe/status/2117157261101469788/photo/1",
+              "media_key": "3_2117060247835627520",
+              "start": 14,
+              "url": "https://t.co/SzYvVhqxPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117494705239769429",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117060247835627520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3252
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117157261101469788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Darkvibe: https://t.co/SzYvVhqxPE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117060247835627520"
+          ]
+        },
+        "author_id": "4484785573",
+        "conversation_id": "2117157261101469788",
+        "created_at": "2026-11-02T07:30:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117157261101469788"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SzYvVhqxPE",
+              "end": 23,
+              "expanded_url": "https://x.com/Darkvibe/status/2117157261101469788/photo/1",
+              "media_key": "3_2117060247835627520",
+              "start": 0,
+              "url": "https://t.co/SzYvVhqxPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117157261101469788",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117060247835627520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3593,
+          "impression_count": 725415,
+          "like_count": 33391,
+          "quote_count": 168,
+          "reply_count": 237,
+          "retweet_count": 3252
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/SzYvVhqxPE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2117494705239769429",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2970,
+          "following_count": 1429,
+          "like_count": 37030,
+          "listed_count": 8,
+          "media_count": 1303,
+          "tweet_count": 11952
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-12-07T09:52:35.000Z",
+        "description": "",
+        "id": "4484785573",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117489449491677659",
+        "name": "Dark.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4484785573/1766957375",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005390352933384192/2pJ4wuPL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392934,
+          "following_count": 479,
+          "like_count": 1592,
+          "listed_count": 156,
+          "media_count": 6706,
+          "tweet_count": 6872
+        },
+        "url": "",
+        "username": "Darkvibe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

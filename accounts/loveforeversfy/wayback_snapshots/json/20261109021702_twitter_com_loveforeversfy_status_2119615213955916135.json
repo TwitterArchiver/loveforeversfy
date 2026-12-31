@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1599012090517540869",
+    "conversation_id": "2119522104156856702",
+    "created_at": "2026-11-09T02:17:02.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:17:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119615213955916135"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119615213955916135",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119522104156856702",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 精准破防了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2386,
+        "media_key": "3_2119522098469339136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWoOHmzbAAA6h1d.jpg",
+        "width": 1852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599012090517540869",
+        "conversation_id": "2119522104156856702",
+        "created_at": "2026-11-09T02:17:02.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:17:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119615213955916135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119615213955916135",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119522104156856702",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 精准破防了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119522098469339136"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2119522104156856702",
+        "created_at": "2026-11-08T20:07:03.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:07:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119522104156856702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OK7QFdGGDN",
+              "end": 29,
+              "expanded_url": "https://x.com/gscdrd3/status/2119522104156856702/photo/1",
+              "media_key": "3_2119522098469339136",
+              "start": 6,
+              "url": "https://t.co/OK7QFdGGDN"
+            },
+            {
+              "display_url": "x.com/gscdrd3/status…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/gscdrd3/status/2119270003983962412",
+              "start": 30,
+              "url": "https://t.co/eIQhLU87V0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119522104156856702",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119522098469339136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 465,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119270003983962412",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "干嘛。。。 https://t.co/OK7QFdGGDN https://t.co/eIQhLU87V0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2119615213955916135",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2966,
+          "following_count": 1427,
+          "like_count": 37053,
+          "listed_count": 8,
+          "media_count": 1302,
+          "tweet_count": 11961
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "来自河南驻马店，喜欢bbc戴锁和做题，幻想找个黑爹牛走自己对象，雷：跨性别同性恋支黑反贼目田腊左粉红蜘蛛黑人皇汉回民，几乎是处男  不是mtf",
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119614311027150958",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 651,
+          "following_count": 636,
+          "like_count": 622,
+          "listed_count": 1,
+          "media_count": 89,
+          "tweet_count": 698
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

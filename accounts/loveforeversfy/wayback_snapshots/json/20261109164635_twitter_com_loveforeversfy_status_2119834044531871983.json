@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1599012090517540869",
+    "conversation_id": "2119834044531871983",
+    "created_at": "2026-11-09T16:46:35.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T17:46:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119834044531871983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1723047974677479424",
+          "start": 3,
+          "username": "ReedPascal"
+        },
+        {
+          "end": 32,
+          "id": "1785999045087125504",
+          "start": 16,
+          "username": "Tranquilnight01"
+        },
+        {
+          "end": 47,
+          "id": "1987824958089973760",
+          "start": 33,
+          "username": "Inumaki689761"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119834044531871983",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119829032217034794",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ReedPascal: @Tranquilnight01 @Inumaki689761 我去真的意外离世了"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [Inumaki689761].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Inumaki689761",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Inumaki689761"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599012090517540869",
+        "conversation_id": "2119834044531871983",
+        "created_at": "2026-11-09T16:46:35.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:46:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119834044531871983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1723047974677479424",
+              "start": 3,
+              "username": "ReedPascal"
+            },
+            {
+              "end": 32,
+              "id": "1785999045087125504",
+              "start": 16,
+              "username": "Tranquilnight01"
+            },
+            {
+              "end": 47,
+              "id": "1987824958089973760",
+              "start": 33,
+              "username": "Inumaki689761"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119834044531871983",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119829032217034794",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ReedPascal: @Tranquilnight01 @Inumaki689761 我去真的意外离世了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1723047974677479424",
+        "conversation_id": "2119429583351263379",
+        "created_at": "2026-11-09T16:26:40.000Z",
+        "display_text_range": [
+          32,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:26:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119829032217034794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1785999045087125504",
+              "start": 0,
+              "username": "Tranquilnight01"
+            },
+            {
+              "end": 31,
+              "id": "1987824958089973760",
+              "start": 17,
+              "username": "Inumaki689761"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119829032217034794",
+        "in_reply_to_user_id": "1785999045087125504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119828180240572811",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tranquilnight01 @Inumaki689761 我去真的意外离世了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2119834044531871983",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2972,
+          "following_count": 1426,
+          "like_count": 37060,
+          "listed_count": 8,
+          "media_count": 1302,
+          "tweet_count": 11964
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-10T18:40:48.000Z",
+        "description": "和平，自由，勇气与爱.",
+        "id": "1723047974677479424",
+        "is_identity_verified": false,
+        "location": "Yamanashi-ken, Japan",
+        "most_recent_tweet_id": "2119829032217034794",
+        "name": "Pascal Reed🕊️",
+        "pinned_tweet_id": "2006756660673720629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1723047974677479424/1790855492",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115151498531557376/jE81hSSC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 101,
+          "like_count": 110776,
+          "listed_count": 2,
+          "media_count": 3104,
+          "tweet_count": 9884
+        },
+        "url": "",
+        "username": "ReedPascal",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-02T11:45:44.000Z",
+        "description": "Materialist,pacifist and furry Following back is always welcomed",
+        "id": "1785999045087125504",
+        "is_identity_verified": false,
+        "location": "Antarctica",
+        "most_recent_tweet_id": "2119828180240572811",
+        "name": "赤海绛天夜夜心",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785999045087125504/1750570893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103127148248924160/aOveqwNf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 3420,
+          "like_count": 12980,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 3361
+        },
+        "url": "",
+        "username": "Tranquilnight01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

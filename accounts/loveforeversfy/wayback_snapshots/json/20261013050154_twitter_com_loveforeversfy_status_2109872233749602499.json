@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109809484394606592"
+      ],
+      "media_source_tweet_id": [
+        "2109809533422068016"
+      ]
+    },
+    "author_id": "1599012090517540869",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2109872233749602499",
+    "created_at": "2026-10-13T05:01:54.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:01:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109872233749602499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1588960539333500928",
+          "start": 3,
+          "username": "GadsdenTusk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jfGJfZDcVK",
+          "end": 62,
+          "expanded_url": "https://x.com/GadsdenTusk/status/2109809533422068016/photo/1",
+          "media_key": "3_2109809484394606592",
+          "start": 39,
+          "url": "https://t.co/jfGJfZDcVK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109872233749602499",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2109809484394606592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 493
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109809533422068016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GadsdenTusk: Goodnight, Everybody! https://t.co/jfGJfZDcVK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1021,
+        "media_key": "3_2109809484394606592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUeMjD0XMAAvVdK.jpg",
+        "width": 826
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109809484394606592"
+          ],
+          "media_source_tweet_id": [
+            "2109809533422068016"
+          ]
+        },
+        "author_id": "1599012090517540869",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109872233749602499",
+        "created_at": "2026-10-13T05:01:54.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:01:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109872233749602499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1588960539333500928",
+              "start": 3,
+              "username": "GadsdenTusk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jfGJfZDcVK",
+              "end": 62,
+              "expanded_url": "https://x.com/GadsdenTusk/status/2109809533422068016/photo/1",
+              "media_key": "3_2109809484394606592",
+              "start": 39,
+              "url": "https://t.co/jfGJfZDcVK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109872233749602499",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109809484394606592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 493
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109809533422068016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GadsdenTusk: Goodnight, Everybody! https://t.co/jfGJfZDcVK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109809484394606592"
+          ]
+        },
+        "author_id": "1588960539333500928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109809533422068016",
+        "created_at": "2026-10-13T00:52:45.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T01:52:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109809533422068016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jfGJfZDcVK",
+              "end": 45,
+              "expanded_url": "https://x.com/GadsdenTusk/status/2109809533422068016/photo/1",
+              "media_key": "3_2109809484394606592",
+              "start": 22,
+              "url": "https://t.co/jfGJfZDcVK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109809533422068016",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109809484394606592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 946,
+          "impression_count": 141219,
+          "like_count": 6749,
+          "quote_count": 72,
+          "reply_count": 76,
+          "retweet_count": 493
+        },
+        "reply_settings": "everyone",
+        "text": "Goodnight, Everybody! https://t.co/jfGJfZDcVK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2109872233749602499",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2937,
+          "following_count": 1443,
+          "like_count": 36827,
+          "listed_count": 11,
+          "media_count": 1296,
+          "tweet_count": 11894
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-05T18:26:15.000Z",
+        "description": "Friendly Neighborhood Pachyderm. Bi. Lib-Right. I play Roblox. Level 25. 🔞 Proudly blocked by @FionaMaray. PFP: @ScrimSuperior #FreeSchlep",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 138,
+                "start": 127,
+                "tag": "FreeSchlep"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 105,
+                "start": 94,
+                "username": "FionaMaray"
+              },
+              {
+                "end": 126,
+                "start": 112,
+                "username": "ScrimSuperior"
+              }
+            ]
+          }
+        },
+        "id": "1588960539333500928",
+        "is_identity_verified": true,
+        "location": "Eau Claire, WI",
+        "most_recent_tweet_id": "2109819964991684993",
+        "name": "Nathan, The Anti-Communist Elephant 🇺🇸🥓",
+        "pinned_tweet_id": "2044132229580726367",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1588960539333500928/1747010384",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968712062776852490/xfvQ_sKG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 841,
+          "following_count": 3944,
+          "like_count": 188588,
+          "listed_count": 2,
+          "media_count": 2975,
+          "tweet_count": 83818
+        },
+        "url": "",
+        "username": "GadsdenTusk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

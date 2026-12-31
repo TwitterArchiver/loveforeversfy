@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1599012090517540869",
+    "conversation_id": "2127925857612353809",
+    "created_at": "2026-12-02T00:40:34.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T01:40:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127925857612353809"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gscdrd3/status…",
+          "end": 64,
+          "expanded_url": "https://twitter.com/gscdrd3/status/2127814281987338380",
+          "start": 41,
+          "url": "https://t.co/ySPkDE08Bn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127925857612353809",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127814281987338380",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我求求你们看看这个上下文尤其是下文\n我笑的想死笑的我爸问我大早上哭什么我说我在笑 https://t.co/ySPkDE08Bn"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599012090517540869",
+        "conversation_id": "2127925857612353809",
+        "created_at": "2026-12-02T00:40:34.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T01:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127925857612353809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gscdrd3/status…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/gscdrd3/status/2127814281987338380",
+              "start": 41,
+              "url": "https://t.co/ySPkDE08Bn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127925857612353809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127814281987338380",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我求求你们看看这个上下文尤其是下文\n我笑的想死笑的我爸问我大早上哭什么我说我在笑 https://t.co/ySPkDE08Bn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105470749217800192",
+        "conversation_id": "2127814098947858514",
+        "created_at": "2026-12-01T17:17:12.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T18:17:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127814281987338380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JonathanLetd/s…",
+              "end": 27,
+              "expanded_url": "https://x.com/JonathanLetd/status/2127814050276884669?a=Qa0UgWYxl9h47eWacsQ&s=19",
+              "start": 4,
+              "url": "https://t.co/yboFFExIov"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127814281987338380",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 519,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127814050276884669",
+            "type": "quoted"
+          },
+          {
+            "id": "2127814098947858514",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "官方回答https://t.co/yboFFExIov"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2127925857612353809",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3045,
+          "following_count": 1365,
+          "like_count": 37233,
+          "listed_count": 7,
+          "media_count": 1299,
+          "tweet_count": 12025
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127925755564966397",
+        "name": "网调且骚爹",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1664,
+          "following_count": 1348,
+          "like_count": 1533,
+          "listed_count": 5,
+          "media_count": 247,
+          "tweet_count": 2390
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
